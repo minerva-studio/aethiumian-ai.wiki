@@ -6,7 +6,7 @@ First create BehaviourTreeData from here :
 
 Then, find the AI Editor under the Window directory and open it. Select the Behaviour Tree Data you just created in the Behaviour Tree or directly open the file you just created, and open it through the Open AI Editor below the warning message in the inspector
 
-![Menu](Documentation/Start4.png)![Menu](https://github.com/Minerva-Studio/Library-of-Meialia-AI/blob/main/Documentation/Start5.png)
+![Menu](https://github.com/Minerva-Studio/Library-of-Meialia-AI/blob/main/Documentation/Start4.png)![Menu](https://github.com/Minerva-Studio/Library-of-Meialia-AI/blob/main/Documentation/Start5.png)
 
 After opening the newly created BehaviourTreeData you will see this interface :
 
@@ -18,6 +18,6 @@ At this point, there is no head node in the tree, click the Create node next to 
 
 Select the node you want to create (example : Sequence), click. This node will be created and set as the head node
 
-<img src ="Documentation/Start3.png" width="800"/>
+<img src ="https://github.com/Minerva-Studio/Library-of-Meialia-AI/blob/main/Documentation/Start3.png" width="800"/>
 
 This completes the basic setup.
