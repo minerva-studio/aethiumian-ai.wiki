@@ -1,6 +1,6 @@
-# Welcome to the Library-of-Meialia-AI wiki!
+**Welcome to the Library-of-Meialia-AI wiki!**
 
-## This AI system uses the structure of [Behaviour Tree](https://en.wikipedia.org/wiki/Behavior_tree_%28artificial_intelligence,_robotics_and_control%29)
+This AI system uses the structure of [Behaviour Tree](https://en.wikipedia.org/wiki/Behavior_tree_%28artificial_intelligence,_robotics_and_control%29)
 
 <details>
   <summary>English Version</summary>
@@ -9,20 +9,18 @@
 
 the documentation of the AI used by the project Library of Meialia (LOM)
 
-([ZH](./DOC_ZH.md)|EN)
-
 This AI system uses the structure of [Behaviour Tree](https://en.wikipedia.org/wiki/Behavior_tree_%28artificial_intelligence,_robotics_and_control%29) (behavior tree)
 
 # Important concept
 
 ## AI (MonoBehaviour)
 
-[Code](AI.cs) `<br>`
+
 AI Component is a script that runs AI, adds an AI to a `gameObject`and assigns a `BehaviourTreeData` to the AI to run the specified behavior tree
 
 ## BehaviourTreeData (ScriptableObject)
 
-[Code](BehaviourTreeData.cs) `<br>`
+
 Behaviour Tree Data stores the data required for an AI to run, created through the directory `Create/Library of Meialia/AI/Behaviour Tree`
 edit AI via `AI Editor`
 
@@ -32,19 +30,19 @@ edit AI via `AI Editor`
 
 ## AIEditor (Editor Window)
 
-[Code](Editor/AIEditor.cs) `<br>`
+
 AI Editor is an AI editing window, consisting of a node editor and a variable table
 
 ## BehaviourTree (Class)
 
-[Code](BehaviourTree.cs) `<br>`
+
 `class BehaviourTree` is the core part of AI and is responsible for the process control of the entire AI
 
 When the behavior tree is never executed (the game starts) or the execution ends, the AI Component will start a new round of execution of the behavior tree before the next update
 
 ## TreeNode (Class)
 
-[Code](TreeNode.cs)
+
 `</br>`
 The base type of the node, each node tells the AI what to do at this node
 <\br>
@@ -576,7 +574,7 @@ public sealed override void Stop();
 
 ### Arithmetic (base class)
 
-[code](Arithmetic/Arithmetic.cs)
+
 
 ### Absolute
 
@@ -864,7 +862,7 @@ tan
 
 ### VectorComponent
 
-[Code](Nodes\Arithmetics\VectorComponent.cs)
+
 
 Get a component
 
@@ -880,7 +878,7 @@ Get a component
 
 ### Call (base class)
 
-[Code](Core/Calls/Call.cs) `<br>`
+
 
 The goal of having this node type is for controlling some other component/the target component. These type of code can execute some functions such like switch animations, execute a method on controlling component
 
@@ -892,7 +890,7 @@ public class Call : TreeNode {
 
 ### ComponentCall
 
-[Code](Core/Calls/ComponentCall.cs) `<br>`
+
 Execute the specified method in the script
 
 - Parameters `string methodName` the name of the method to be executed in the script
@@ -906,7 +904,7 @@ Execute the specified method in the script
 
 ### Instantiate
 
-[Code](Core/Calls/Instantiate.cs)
+
 
 Generate an instance of Prefab
 
@@ -935,7 +933,7 @@ Generate an instance of Prefab
 
 ### DebugPrint
 
-[Code](Core/Calls/DebugPrint.cs)
+
 
 A Debug-only node that prints message to the console
 
@@ -959,7 +957,7 @@ The `ComparableDetermine` can not just the assertion, but also store the data it
 
 ### Determine (base class)
 
-[Code](Determines/Determine.cs)
+
 `<br>`
 The parent class of the node of the determine type
 
@@ -979,7 +977,7 @@ public abstract class Determine : DetermineBase{
 
 ### ComparableDetermine `<T>` (base class)
 
-[Code](Core/Determines/Determine.cs)
+
 `<br>`
 The parent class of the node of the determine type
 
@@ -1008,7 +1006,7 @@ public abstract class ComparableDetermine<T> : DetermineBase {
 
 > Note: All node that inherit from this class is not considered as part of AI Core, because it repquires more than `namespace Amlos.AI` but also other namespaces
 
-[Code](Core/Determines/DistanceToPlayer.cs)
+
 <\br>
 
 - Parameters
@@ -1018,7 +1016,7 @@ public abstract class ComparableDetermine<T> : DetermineBase {
 
 ### IsPlayingAnimation
 
-[Code](Core/Determines/IsPlayingAnimation.cs)
+
 <\br>
 
 - Parameters
@@ -1168,7 +1166,7 @@ Terminate the execution of a node
 
 ## Attribute Attribute
 
-### NodeTipAttribute [code](Core/Attributes/NodeTipAttribute.cs)
+### NodeTipAttribute 
 
 Add a comment to a node to display in AIEditor
 
@@ -1192,17 +1190,17 @@ Restrict the type of generic variables, allowing only the types in the parameter
 
 > Attention! All scripts under this namespace are only allowed to be used in the Editor, which means that they cannot exist in the game after the game is compiled.
 
-### CustomNodeDrawerBase [code](Editor/CustomNodeDrawers.cs)
+### CustomNodeDrawerBase 
 
 all NodeDrawers, providing various tools to draw a node
 
-### DefaultDrawer [code](Editor/DefaultNodeDrawer.cs)
+### DefaultDrawer 
 
 Default Node Painter
 
 > When a node does not have a drawer set, the node is drawn by the default drawer
 
-### CustomNodeDrawerAttribute [code](Editor/CustomNodeDrawerAttribute.cs)
+### CustomNodeDrawerAttribute 
 
 Customize the Attribute of Node Drawer, for example :
 
@@ -1216,7 +1214,7 @@ public class AlwaysDrawer : CustomNodeDrawerBase
 
 custom draw script responsible for drawing the node Always
 
-### AIEditor [code](Editor/AIEditor.cs)
+### AIEditor 
 
 AI Editor window
 
@@ -1228,20 +1226,18 @@ AI Editor window
 
 这是项目 Library of Meialia (LOM) 所使用的AI的文档
 
-(ZH|[EN](./DOC_EN.md))
-
 本AI系统使用 [Behaviour Tree](https://en.wikipedia.org/wiki/Behavior_tree_%28artificial_intelligence,_robotics_and_control%29) (行为树) 的结构
 
 # 重要概念
 
 ## AI (MonoBehaviour)
 
-[Code](AI.cs)
+
 AI Component为运行AI的脚本,给一个 `gameObject`添加一个AI 并且给AI指定一个 `BehaviourTreeData` 以运行指定的行为树
 
 ## BehaviourTreeData (ScriptableObject)
 
-[Code](BehaviourTreeData.cs)
+
 Behaviour Tree Data 储存一个AI运行所需要的数据,通过目录 `Create/Library of Meialia/AI/Behaviour Tree`创建
 请通过 `AI Editor` 编辑AI
 
@@ -1251,19 +1247,19 @@ Behaviour Tree Data 储存一个AI运行所需要的数据,通过目录 `Create/
 
 ## AIEditor (Editor Window)
 
-[Code](Editor/AIEditor.cs)
+
 AI Editor 为AI 编辑窗口,由节点编辑器与变量表组成
 
 ## BehaviourTree (Class)
 
-[Code](BehaviourTree.cs)
+
 `class BehaviourTree` 为AI的核心部分,负责整个AI的流程控制
 
 当行为树从未被执行(游戏开始)或者执行结束,AI Component将在下一次Update前开始新一轮的行为树的执行
 
 ## TreeNode (Class)
 
-[Code](TreeNode.cs)
+
 节点的基类型，每一个节点都告诉AI需要在这个节点的时候做什么 `<br>`
 节点的执行方式由其子节点的返回值控制,行为树的每一节点在执行后将给它的父节点一个 `bool`返回值:
 
@@ -1792,7 +1788,7 @@ Movement节点只负责移动到它的最终目的地（目的地由模式决定
 
 ### Arithmetic (基类)
 
-[code](Arithmetic/Arithmetic.cs)
+
 
 ```c#
 //initialize the node
@@ -2093,7 +2089,7 @@ tan
 
 ### VectorComponent
 
-[Code](Nodes\Arithmetics\VectorComponent.cs)
+
 
 获取Vector的一个或者多个Component
 
@@ -2109,7 +2105,7 @@ tan
 
 ### Call (基类)
 
-[Code](Calls/Call.cs) `<br>`
+
 这种节点类型的作用是为了控制一些其他组件/目标组件。 这些类型的代码可以执行一些功能，例如切换动画，执行控制组件的方法
 
 ```c#
@@ -2120,7 +2116,7 @@ public class Call : TreeNode {
 
 ### ComponentCall
 
-[Code](Calls/ComponentCall.cs)
+
 执行脚本中的指定方法
 
 - 参数
@@ -2159,7 +2155,7 @@ public class Call : TreeNode {
 
 ### DebugPrint
 
-[Code](Core/Calls/DebugPrint.cs)
+
 将消息打印到控制台的调试节点
 
 使用此节点打印行为树中的变量值
@@ -2181,7 +2177,7 @@ public class Call : TreeNode {
 
 ### Determine (基类)
 
-[Code](Core/Determines/Determine.cs) `<br>`
+
 判断类型的节点的父类
 
 ```c#
@@ -2199,7 +2195,7 @@ public abstract class Determine : DetermineBase{
 
 ### ComparableDetermine `<T>` (base class)
 
-[Code](Core/Determines/Determine.cs)
+
 `<br>`
 ComparableDetermine的基类
 
@@ -2393,7 +2389,7 @@ public abstract class ComparableDetermine<T> : DetermineBase {
 
 ## 特性 Attribute
 
-### NodeTipAttribute [code](Core/Attributes/NodeTipAttribute.cs)
+### NodeTipAttribute 
 
 给一个节点添加在AIEditor中显示的注释
 
@@ -2417,17 +2413,17 @@ public abstract class ComparableDetermine<T> : DetermineBase {
 
 > 注意！位于这个namespace底下的所有脚本只允许在Editor中使用，意味着他们不可能在游戏编译完成后存在于游戏中
 
-### CustomNodeDrawerBase [code](Editor/CustomNodeDrawerBase.cs)
+### CustomNodeDrawerBase 
 
 所有NodeDrawer的基类型，提供各类工具来绘制一个节点
 
-### DefaultDrawer [code](Editor/DefaultNodeDrawer.cs)
+### DefaultDrawer 
 
 默认节点绘制器
 
 > 当一个节点没有设置一个绘制器时，该节点就会被默认绘制器所绘制
 
-### CustomNodeDrawerAttribute [code](Editor/CustomNodeDrawerAttribute.cs)
+### CustomNodeDrawerAttribute 
 
 自定义Node Drawer的Attribute，举例:
 
@@ -2441,7 +2437,7 @@ public class AlwaysDrawer : CustomNodeDrawerBase
 
 这是一个负责绘制节点Always的自定义绘制脚本
 
-### AIEdtor [code](Editor/AIEditor.cs)
+### AIEdtor 
 
 AI Editor窗口的脚本
 
